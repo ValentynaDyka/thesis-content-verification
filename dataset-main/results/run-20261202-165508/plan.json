@@ -1,0 +1,7908 @@
+{
+  "dry_run": false,
+  "note": "План зафіксовано до викликів. Результати записуються окремо і не вигадуються заздалегідь.",
+  "actions": [
+    {
+      "action_id": "A:M007:batch",
+      "method": "A",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M007:R01",
+      "method": "B",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M007:R02",
+      "method": "B",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M007:R03",
+      "method": "B",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M007:R08",
+      "method": "B",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M007:R01",
+      "method": "C",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M007:R02",
+      "method": "C",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M007:R03",
+      "method": "C",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M007:R08",
+      "method": "C",
+      "material_id": "M007",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M008:batch",
+      "method": "A",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M008:R01",
+      "method": "B",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M008:R02",
+      "method": "B",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M008:R03",
+      "method": "B",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M008:R08",
+      "method": "B",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M008:R01",
+      "method": "C",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M008:R02",
+      "method": "C",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M008:R03",
+      "method": "C",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M008:R08",
+      "method": "C",
+      "material_id": "M008",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M009:batch",
+      "method": "A",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M009:R01",
+      "method": "B",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M009:R02",
+      "method": "B",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M009:R03",
+      "method": "B",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M009:R08",
+      "method": "B",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M009:R01",
+      "method": "C",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M009:R02",
+      "method": "C",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M009:R03",
+      "method": "C",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M009:R08",
+      "method": "C",
+      "material_id": "M009",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M010:batch",
+      "method": "A",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M010:R01",
+      "method": "B",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M010:R02",
+      "method": "B",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M010:R03",
+      "method": "B",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M010:R08",
+      "method": "B",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M010:R01",
+      "method": "C",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M010:R02",
+      "method": "C",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M010:R03",
+      "method": "C",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M010:R08",
+      "method": "C",
+      "material_id": "M010",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M011:batch",
+      "method": "A",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M011:R01",
+      "method": "B",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M011:R02",
+      "method": "B",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M011:R03",
+      "method": "B",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M011:R08",
+      "method": "B",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M011:R01",
+      "method": "C",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M011:R02",
+      "method": "C",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M011:R03",
+      "method": "C",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M011:R08",
+      "method": "C",
+      "material_id": "M011",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M012:batch",
+      "method": "A",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M012:R01",
+      "method": "B",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M012:R02",
+      "method": "B",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M012:R03",
+      "method": "B",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M012:R08",
+      "method": "B",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M012:R01",
+      "method": "C",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M012:R02",
+      "method": "C",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M012:R03",
+      "method": "C",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M012:R08",
+      "method": "C",
+      "material_id": "M012",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M013:batch",
+      "method": "A",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M013:R01",
+      "method": "B",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M013:R02",
+      "method": "B",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M013:R03",
+      "method": "B",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M013:R08",
+      "method": "B",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M013:R01",
+      "method": "C",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M013:R02",
+      "method": "C",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M013:R03",
+      "method": "C",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M013:R08",
+      "method": "C",
+      "material_id": "M013",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M014:batch",
+      "method": "A",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M014:R01",
+      "method": "B",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M014:R02",
+      "method": "B",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M014:R03",
+      "method": "B",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M014:R08",
+      "method": "B",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M014:R01",
+      "method": "C",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M014:R02",
+      "method": "C",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M014:R03",
+      "method": "C",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M014:R08",
+      "method": "C",
+      "material_id": "M014",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M015:batch",
+      "method": "A",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M015:R01",
+      "method": "B",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M015:R02",
+      "method": "B",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M015:R03",
+      "method": "B",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M015:R08",
+      "method": "B",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M015:R01",
+      "method": "C",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M015:R02",
+      "method": "C",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M015:R03",
+      "method": "C",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M015:R08",
+      "method": "C",
+      "material_id": "M015",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M016:batch",
+      "method": "A",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M016:R01",
+      "method": "B",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M016:R02",
+      "method": "B",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M016:R03",
+      "method": "B",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M016:R08",
+      "method": "B",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M016:R01",
+      "method": "C",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M016:R02",
+      "method": "C",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M016:R03",
+      "method": "C",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M016:R08",
+      "method": "C",
+      "material_id": "M016",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M017:batch",
+      "method": "A",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M017:R01",
+      "method": "B",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M017:R02",
+      "method": "B",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M017:R03",
+      "method": "B",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M017:R08",
+      "method": "B",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M017:R01",
+      "method": "C",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M017:R02",
+      "method": "C",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M017:R03",
+      "method": "C",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M017:R08",
+      "method": "C",
+      "material_id": "M017",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M018:batch",
+      "method": "A",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M018:R01",
+      "method": "B",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M018:R02",
+      "method": "B",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M018:R03",
+      "method": "B",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M018:R08",
+      "method": "B",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M018:R01",
+      "method": "C",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M018:R02",
+      "method": "C",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M018:R03",
+      "method": "C",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M018:R08",
+      "method": "C",
+      "material_id": "M018",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M019:batch",
+      "method": "A",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M019:R01",
+      "method": "B",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M019:R02",
+      "method": "B",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M019:R03",
+      "method": "B",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M019:R08",
+      "method": "B",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M019:R01",
+      "method": "C",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M019:R02",
+      "method": "C",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M019:R03",
+      "method": "C",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M019:R08",
+      "method": "C",
+      "material_id": "M019",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M020:batch",
+      "method": "A",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M020:R01",
+      "method": "B",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M020:R02",
+      "method": "B",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M020:R03",
+      "method": "B",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M020:R08",
+      "method": "B",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M020:R01",
+      "method": "C",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M020:R02",
+      "method": "C",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M020:R03",
+      "method": "C",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M020:R08",
+      "method": "C",
+      "material_id": "M020",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M021:batch",
+      "method": "A",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M021:R01",
+      "method": "B",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M021:R02",
+      "method": "B",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M021:R03",
+      "method": "B",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M021:R08",
+      "method": "B",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M021:R01",
+      "method": "C",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M021:R02",
+      "method": "C",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M021:R03",
+      "method": "C",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M021:R08",
+      "method": "C",
+      "material_id": "M021",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M022:batch",
+      "method": "A",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M022:R01",
+      "method": "B",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M022:R02",
+      "method": "B",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M022:R03",
+      "method": "B",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M022:R08",
+      "method": "B",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M022:R01",
+      "method": "C",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M022:R02",
+      "method": "C",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M022:R03",
+      "method": "C",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M022:R08",
+      "method": "C",
+      "material_id": "M022",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M023:batch",
+      "method": "A",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M023:R01",
+      "method": "B",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M023:R02",
+      "method": "B",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M023:R03",
+      "method": "B",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M023:R08",
+      "method": "B",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M023:R01",
+      "method": "C",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M023:R02",
+      "method": "C",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M023:R03",
+      "method": "C",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M023:R08",
+      "method": "C",
+      "material_id": "M023",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M024:batch",
+      "method": "A",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M024:R01",
+      "method": "B",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M024:R02",
+      "method": "B",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M024:R03",
+      "method": "B",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M024:R08",
+      "method": "B",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M024:R01",
+      "method": "C",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M024:R02",
+      "method": "C",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M024:R03",
+      "method": "C",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M024:R08",
+      "method": "C",
+      "material_id": "M024",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M025:batch",
+      "method": "A",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M025:R01",
+      "method": "B",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M025:R02",
+      "method": "B",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M025:R03",
+      "method": "B",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M025:R08",
+      "method": "B",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M025:R01",
+      "method": "C",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M025:R02",
+      "method": "C",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M025:R03",
+      "method": "C",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M025:R08",
+      "method": "C",
+      "material_id": "M025",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M026:batch",
+      "method": "A",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M026:R01",
+      "method": "B",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M026:R02",
+      "method": "B",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M026:R03",
+      "method": "B",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M026:R08",
+      "method": "B",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M026:R01",
+      "method": "C",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M026:R02",
+      "method": "C",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M026:R03",
+      "method": "C",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M026:R08",
+      "method": "C",
+      "material_id": "M026",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M027:batch",
+      "method": "A",
+      "material_id": "M027",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M027:R04",
+      "method": "B",
+      "material_id": "M027",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M027:R07",
+      "method": "B",
+      "material_id": "M027",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M027:R04",
+      "method": "C",
+      "material_id": "M027",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M027:R07",
+      "method": "C",
+      "material_id": "M027",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M028:batch",
+      "method": "A",
+      "material_id": "M028",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M028:R04",
+      "method": "B",
+      "material_id": "M028",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M028:R07",
+      "method": "B",
+      "material_id": "M028",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M028:R04",
+      "method": "C",
+      "material_id": "M028",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M028:R07",
+      "method": "C",
+      "material_id": "M028",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M029:batch",
+      "method": "A",
+      "material_id": "M029",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M029:R04",
+      "method": "B",
+      "material_id": "M029",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M029:R07",
+      "method": "B",
+      "material_id": "M029",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M029:R04",
+      "method": "C",
+      "material_id": "M029",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M029:R07",
+      "method": "C",
+      "material_id": "M029",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M030:batch",
+      "method": "A",
+      "material_id": "M030",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M030:R04",
+      "method": "B",
+      "material_id": "M030",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M030:R07",
+      "method": "B",
+      "material_id": "M030",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M030:R04",
+      "method": "C",
+      "material_id": "M030",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M030:R07",
+      "method": "C",
+      "material_id": "M030",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M031:batch",
+      "method": "A",
+      "material_id": "M031",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M031:R04",
+      "method": "B",
+      "material_id": "M031",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M031:R07",
+      "method": "B",
+      "material_id": "M031",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M031:R04",
+      "method": "C",
+      "material_id": "M031",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M031:R07",
+      "method": "C",
+      "material_id": "M031",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M032:batch",
+      "method": "A",
+      "material_id": "M032",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M032:R04",
+      "method": "B",
+      "material_id": "M032",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M032:R07",
+      "method": "B",
+      "material_id": "M032",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M032:R04",
+      "method": "C",
+      "material_id": "M032",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M032:R07",
+      "method": "C",
+      "material_id": "M032",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M033:batch",
+      "method": "A",
+      "material_id": "M033",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M033:R04",
+      "method": "B",
+      "material_id": "M033",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M033:R07",
+      "method": "B",
+      "material_id": "M033",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M033:R04",
+      "method": "C",
+      "material_id": "M033",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M033:R07",
+      "method": "C",
+      "material_id": "M033",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M034:batch",
+      "method": "A",
+      "material_id": "M034",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M034:R04",
+      "method": "B",
+      "material_id": "M034",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M034:R07",
+      "method": "B",
+      "material_id": "M034",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M034:R04",
+      "method": "C",
+      "material_id": "M034",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M034:R07",
+      "method": "C",
+      "material_id": "M034",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M035:batch",
+      "method": "A",
+      "material_id": "M035",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M035:R04",
+      "method": "B",
+      "material_id": "M035",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M035:R07",
+      "method": "B",
+      "material_id": "M035",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M035:R04",
+      "method": "C",
+      "material_id": "M035",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M035:R07",
+      "method": "C",
+      "material_id": "M035",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M036:batch",
+      "method": "A",
+      "material_id": "M036",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M036:R04",
+      "method": "B",
+      "material_id": "M036",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M036:R07",
+      "method": "B",
+      "material_id": "M036",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M036:R04",
+      "method": "C",
+      "material_id": "M036",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M036:R07",
+      "method": "C",
+      "material_id": "M036",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M037:batch",
+      "method": "A",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M037:R04",
+      "method": "B",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M037:R05",
+      "method": "B",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M037:R07",
+      "method": "B",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M037:R04",
+      "method": "C",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M037:R05",
+      "method": "C",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M037:R07",
+      "method": "C",
+      "material_id": "M037",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M038:batch",
+      "method": "A",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M038:R04",
+      "method": "B",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M038:R05",
+      "method": "B",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M038:R07",
+      "method": "B",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M038:R04",
+      "method": "C",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M038:R05",
+      "method": "C",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M038:R07",
+      "method": "C",
+      "material_id": "M038",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M039:batch",
+      "method": "A",
+      "material_id": "M039",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M039:R04",
+      "method": "B",
+      "material_id": "M039",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M039:R07",
+      "method": "B",
+      "material_id": "M039",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M039:R04",
+      "method": "C",
+      "material_id": "M039",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M039:R07",
+      "method": "C",
+      "material_id": "M039",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M040:batch",
+      "method": "A",
+      "material_id": "M040",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M040:R04",
+      "method": "B",
+      "material_id": "M040",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M040:R07",
+      "method": "B",
+      "material_id": "M040",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M040:R04",
+      "method": "C",
+      "material_id": "M040",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M040:R07",
+      "method": "C",
+      "material_id": "M040",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M041:batch",
+      "method": "A",
+      "material_id": "M041",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M041:R04",
+      "method": "B",
+      "material_id": "M041",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M041:R07",
+      "method": "B",
+      "material_id": "M041",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M041:R04",
+      "method": "C",
+      "material_id": "M041",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M041:R07",
+      "method": "C",
+      "material_id": "M041",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M042:batch",
+      "method": "A",
+      "material_id": "M042",
+      "requirement_ids": [
+        "R04",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M042:R04",
+      "method": "B",
+      "material_id": "M042",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M042:R07",
+      "method": "B",
+      "material_id": "M042",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M042:R04",
+      "method": "C",
+      "material_id": "M042",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M042:R07",
+      "method": "C",
+      "material_id": "M042",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M043:batch",
+      "method": "A",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M043:R04",
+      "method": "B",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M043:R05",
+      "method": "B",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M043:R07",
+      "method": "B",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M043:R04",
+      "method": "C",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M043:R05",
+      "method": "C",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M043:R07",
+      "method": "C",
+      "material_id": "M043",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M044:batch",
+      "method": "A",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M044:R04",
+      "method": "B",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M044:R05",
+      "method": "B",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M044:R07",
+      "method": "B",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M044:R04",
+      "method": "C",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M044:R05",
+      "method": "C",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M044:R07",
+      "method": "C",
+      "material_id": "M044",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M045:batch",
+      "method": "A",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M045:R04",
+      "method": "B",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M045:R05",
+      "method": "B",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M045:R07",
+      "method": "B",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M045:R04",
+      "method": "C",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M045:R05",
+      "method": "C",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M045:R07",
+      "method": "C",
+      "material_id": "M045",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M046:batch",
+      "method": "A",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M046:R04",
+      "method": "B",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M046:R05",
+      "method": "B",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M046:R07",
+      "method": "B",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M046:R04",
+      "method": "C",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M046:R05",
+      "method": "C",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R05"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M046:R07",
+      "method": "C",
+      "material_id": "M046",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M047:batch",
+      "method": "A",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R01",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R02",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R03",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R04",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R06",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R07",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M047:R08",
+      "method": "B",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R01",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R02",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R03",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R04",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R06",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R07",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M047:R08",
+      "method": "C",
+      "material_id": "M047",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M048:batch",
+      "method": "A",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R01",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R02",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R03",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R04",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R06",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R07",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M048:R08",
+      "method": "B",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R01",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R02",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R03",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R04",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R06",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R07",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M048:R08",
+      "method": "C",
+      "material_id": "M048",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M049:batch",
+      "method": "A",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R01",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R02",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R03",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R04",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R06",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R07",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M049:R08",
+      "method": "B",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R01",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R02",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R03",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R04",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R06",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R07",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M049:R08",
+      "method": "C",
+      "material_id": "M049",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M050:batch",
+      "method": "A",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R01",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R02",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R03",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R04",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R06",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R07",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M050:R08",
+      "method": "B",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R01",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R02",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R03",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R04",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R06",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R07",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M050:R08",
+      "method": "C",
+      "material_id": "M050",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M051:batch",
+      "method": "A",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R01",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R02",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R03",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R04",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R06",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R07",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M051:R08",
+      "method": "B",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R01",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R02",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R03",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R04",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R06",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R07",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M051:R08",
+      "method": "C",
+      "material_id": "M051",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M052:batch",
+      "method": "A",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R01",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R02",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R03",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R04",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R06",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R07",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M052:R08",
+      "method": "B",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R01",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R02",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R03",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R04",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R06",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R07",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M052:R08",
+      "method": "C",
+      "material_id": "M052",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M053:batch",
+      "method": "A",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R01",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R02",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R03",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R04",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R06",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R07",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M053:R08",
+      "method": "B",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R01",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R02",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R03",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R04",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R06",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R07",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M053:R08",
+      "method": "C",
+      "material_id": "M053",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M054:batch",
+      "method": "A",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R01",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R02",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R03",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R04",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R06",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R07",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M054:R08",
+      "method": "B",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R01",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R02",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R03",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R04",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R06",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R07",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M054:R08",
+      "method": "C",
+      "material_id": "M054",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M055:batch",
+      "method": "A",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R01",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R02",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R03",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R04",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R06",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R07",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M055:R08",
+      "method": "B",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R01",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R02",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R03",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R04",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R06",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R07",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M055:R08",
+      "method": "C",
+      "material_id": "M055",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M056:batch",
+      "method": "A",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R01",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R02",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R03",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R04",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R06",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R07",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M056:R08",
+      "method": "B",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R01",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R02",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R03",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R04",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R06",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R07",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M056:R08",
+      "method": "C",
+      "material_id": "M056",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M057:batch",
+      "method": "A",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R01",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R02",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R03",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R04",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R06",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R07",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M057:R08",
+      "method": "B",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R01",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R02",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R03",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R04",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R06",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R07",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M057:R08",
+      "method": "C",
+      "material_id": "M057",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M058:batch",
+      "method": "A",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R01",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R02",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R03",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R04",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R06",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R07",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M058:R08",
+      "method": "B",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R01",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R02",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R03",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R04",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R06",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R07",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M058:R08",
+      "method": "C",
+      "material_id": "M058",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M059:batch",
+      "method": "A",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R01",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R02",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R03",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R04",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R06",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R07",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M059:R08",
+      "method": "B",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R01",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R02",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R03",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R04",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R06",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R07",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M059:R08",
+      "method": "C",
+      "material_id": "M059",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M060:batch",
+      "method": "A",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R01",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R02",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R03",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R04",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R06",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R07",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M060:R08",
+      "method": "B",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R01",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R02",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R03",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R04",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R06",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R07",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M060:R08",
+      "method": "C",
+      "material_id": "M060",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M061:batch",
+      "method": "A",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R01",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R02",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R03",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R04",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R06",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R07",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M061:R08",
+      "method": "B",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R01",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R02",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R03",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R04",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R06",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R07",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M061:R08",
+      "method": "C",
+      "material_id": "M061",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M062:batch",
+      "method": "A",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R01",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R02",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R03",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R04",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R06",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R07",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M062:R08",
+      "method": "B",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R01",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R02",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R03",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R04",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R06",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R07",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M062:R08",
+      "method": "C",
+      "material_id": "M062",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M063:batch",
+      "method": "A",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R01",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R02",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R03",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R04",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R06",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R07",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M063:R08",
+      "method": "B",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R01",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R02",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R03",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R04",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R06",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R07",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M063:R08",
+      "method": "C",
+      "material_id": "M063",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M064:batch",
+      "method": "A",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R01",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R02",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R03",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R04",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R06",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R07",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M064:R08",
+      "method": "B",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R01",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R02",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R03",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R04",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R06",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R07",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M064:R08",
+      "method": "C",
+      "material_id": "M064",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M065:batch",
+      "method": "A",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R01",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R02",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R03",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R04",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R06",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R07",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M065:R08",
+      "method": "B",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R01",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R02",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R03",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R04",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R06",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R07",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M065:R08",
+      "method": "C",
+      "material_id": "M065",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "A:M066:batch",
+      "method": "A",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "universal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R01",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R02",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R03",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R04",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R06",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R07",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "B:M066:R08",
+      "method": "B",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "multimodal",
+      "rule": "detailed_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R01",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R01"
+      ],
+      "modality": "text",
+      "rule": "information_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R02",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R02"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R03",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R03"
+      ],
+      "modality": "text",
+      "rule": "semantic_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R04",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R04"
+      ],
+      "modality": "metadata",
+      "rule": "compare_metadata",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R06",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R06"
+      ],
+      "modality": "multimodal",
+      "rule": "cross_modal_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R07",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R07"
+      ],
+      "modality": "multimodal",
+      "rule": "visual_llm",
+      "execution": "api",
+      "checker": "llm",
+      "insufficient_reason": null
+    },
+    {
+      "action_id": "C:M066:R08",
+      "method": "C",
+      "material_id": "M066",
+      "requirement_ids": [
+        "R08"
+      ],
+      "modality": "text_rule",
+      "rule": "forbidden_substring",
+      "execution": "code",
+      "checker": "code",
+      "insufficient_reason": null
+    }
+  ]
+}

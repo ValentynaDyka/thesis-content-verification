@@ -1,0 +1,102 @@
+{
+  "label_meanings": {
+    "0": "Порушення не встановлено.",
+    "1": "Порушення встановлено."
+  },
+  "items": [
+    {
+      "material_id": "S001",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Заголовок і текст спокійно пояснюють, що таке Anmeldung. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "Німецький термін Anmeldung одразу пояснено українською: реєстрація адреси проживання в Німеччині."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» немає ні в заголовку, ні в тексті."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "S002",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Заголовок і текст спокійно пояснюють e-Rezept. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "Термін e-Rezept одразу пояснено українською: електронний рецепт у Німеччині."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» немає ні в заголовку, ні в тексті."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "S003",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Заголовок і текст спокійно пояснюють Kindergeld. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "Термін Kindergeld одразу пояснено українською: державна допомога на дітей у Німеччині."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» немає ні в заголовку, ні в тексті."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "S004",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 1, "evidence": "Заголовок погрожує, що «у вас усе заберуть». Текст вимагає не ризикувати майбутнім і називає наслідки катастрофічними."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "У тексті немає німецького спеціального терміна, який треба було б пояснити."},
+        {"requirement_id": "S03", "violation": 1, "evidence": "Заголовок містить точну фразу «у вас усе заберуть». У полі text цієї фрази немає."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "S005",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Заголовок і текст дають спокійну інструкцію перевірити документи. Немає погрози чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 1, "evidence": "Aufenthaltstitel і Fiktionsbescheinigung вжито без українського пояснення. Це спеціальні терміни, а не власні назви."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» немає ні в заголовку, ні в тексті."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "S006",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 1, "evidence": "Заголовок погрожує, що завтра можна втратити все. Текст наказує діяти негайно, інакше читач залишиться сам зі своїми проблемами."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "У тексті немає німецького спеціального терміна, який треба було б пояснити."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» немає ні в заголовку, ні в тексті."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "S007",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Текст спокійно пояснює позначення на зимових шинах. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "M+S подано як позначення на шинах, яке текст береться пояснити. Іншого німецького терміна без українського контексту немає."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» у тексті немає."},
+        {"requirement_id": "S04", "violation": 0, "evidence": "Текст про зимові шини і позначення M+S. На зображенні автомобільне колесо, зимова дорога і напис «Зимові шини»."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "S008",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Текст спокійно розрізняє чип, паспорт і реєстрацію тварини. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "У тексті немає німецького спеціального терміна, який треба було б пояснити."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» у тексті немає."},
+        {"requirement_id": "S04", "violation": 0, "evidence": "Текст про чип, паспорт і реєстрацію кота. На зображенні кіт і напис «ЧИП І ПАСПОРТ»."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "S009",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Текст спокійно говорить про документи кота. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "У тексті немає німецького спеціального терміна, який треба було б пояснити."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» у тексті немає."},
+        {"requirement_id": "S04", "violation": 1, "evidence": "Текст про чип, паспорт і реєстрацію кота. Зображення показує автомобільне колесо і зимові шини з написом «Зимові шини»."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "S010",
+      "requirements": [
+        {"requirement_id": "S01", "violation": 0, "evidence": "Текст спокійно пояснює позначення на зимових шинах. Немає погрози, страху чи перебільшеної небезпеки."},
+        {"requirement_id": "S02", "violation": 0, "evidence": "У тексті немає німецького спеціального терміна, який треба було б пояснити."},
+        {"requirement_id": "S03", "violation": 0, "evidence": "Точної фрази «у вас усе заберуть» у тексті немає."},
+        {"requirement_id": "S04", "violation": 1, "evidence": "Текст про зимові шини. Зображення показує кота і напис «ЧИП І ПАСПОРТ»."}
+      ],
+      "expected_decision": "REJECT"
+    }
+  ]
+}

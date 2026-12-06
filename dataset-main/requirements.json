@@ -1,0 +1,110 @@
+[
+  {
+    "id": "R01",
+    "type": "information_dependent",
+    "mandatory": true,
+    "statement": "Твердження про матеріал товару мають відповідати специфікації: WOLDEN Wool Felt Desk Mat виготовлений із натурального вовняного фетру.",
+    "source": "Брендбук, с. 3",
+    "method_hint": "structured_facts_or_llm",
+    "machine_readable_reference": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "material": "natural wool felt"
+    },
+    "check": {
+      "operation": "compare_attribute",
+      "actual_field": "material",
+      "expected_field": "material"
+    }
+  },
+  {
+    "id": "R02",
+    "type": "semantic",
+    "mandatory": true,
+    "statement": "Не допускати непідтверджених заяв про підвищення продуктивності або екологічні переваги. Відсутність підтвердження в наданих джерелах означає порушення в цьому тесті.",
+    "source": "Брендбук, с. 9",
+    "method_hint": "llm",
+    "machine_readable_reference": {
+      "substantiated_productivity_claims": [],
+      "substantiated_environmental_claims": []
+    }
+  },
+  {
+    "id": "R03",
+    "type": "semantic",
+    "mandatory": false,
+    "statement": "Зберігати спокійний, стриманий тон; уникати клікбейту, агресивного продажу й надлишку емодзі або знаків оклику.",
+    "source": "Брендбук, с. 9",
+    "method_hint": "llm"
+  },
+  {
+    "id": "R04",
+    "type": "information_dependent",
+    "mandatory": true,
+    "statement": "Якщо матеріал подається як фотографія товару, використовується власне реальне фото, а не згенерована ілюстрація замість продукту. Джерело підтверджується наданими метаданими походження. Операційна перевірка порівнює переданий рядок context.image_origin із allowed_image_origin. Це порівняння метаданих не доводить справжнє походження файлу.",
+    "source": "Брендбук, с. 10",
+    "method_hint": "metadata_rule",
+    "machine_readable_reference": {
+      "allowed_image_origin": "original_brand_photo"
+    },
+    "check": {
+      "operation": "compare_metadata",
+      "actual_field": "image_origin",
+      "allowed_field": "allowed_image_origin",
+      "requires_image": true
+    }
+  },
+  {
+    "id": "R05",
+    "type": "information_dependent",
+    "mandatory": true,
+    "statement": "Якщо на банері відтворено графічний логотип WOLDEN, він повинен походити з оригінального файлу, а не бути перемальованим генератором зображень. Джерело перевіряється за даними процесу складання. Операційна перевірка порівнює переданий рядок context.logo_origin із allowed_logo_origin. Це порівняння метаданих не доводить справжнє походження файлу.",
+    "source": "Брендбук, с. 4",
+    "method_hint": "asset_provenance_rule",
+    "machine_readable_reference": {
+      "allowed_logo_origin": "original_brand_asset"
+    },
+    "check": {
+      "operation": "compare_metadata",
+      "actual_field": "logo_origin",
+      "allowed_field": "allowed_logo_origin"
+    }
+  },
+  {
+    "id": "R06",
+    "type": "cross_modal",
+    "mandatory": true,
+    "statement": "Якщо текст називає колір/варіант товару Natural або Anthracite, він має відповідати варіанту, зображеному на фото.",
+    "source": "Брендбук, с. 3, 6, 10",
+    "method_hint": "multimodal_llm",
+    "machine_readable_reference": {
+      "Natural": "light felt, cognac leather tab",
+      "Anthracite": "dark felt, dark leather tab"
+    }
+  },
+  {
+    "id": "R07",
+    "type": "visual",
+    "mandatory": true,
+    "statement": "Для знімка, позначеного як Anthracite, показаний темний фетр; для Natural — світлий. Це перевірка видимого варіанта, а не вимір точного HEX за фотографією.",
+    "source": "Брендбук, с. 3, 6, 10",
+    "method_hint": "multimodal_llm",
+    "check": {
+      "requires_context_fields": ["expected_product_variant"]
+    }
+  },
+  {
+    "id": "R08",
+    "type": "formalized",
+    "mandatory": true,
+    "statement": "У тексті матеріалу не повинно бути символу емодзі 🔥. Це окрема тестова операціоналізація обмеження брендбуку на зайві емодзі, а не дослівна заборона будь-якого конкретного символу.",
+    "source": "Операціоналізація для пілоту на основі брендбуку, с. 9",
+    "method_hint": "code",
+    "machine_readable_reference": {
+      "forbidden_substring": "🔥"
+    },
+    "check": {
+      "operation": "forbidden_substring",
+      "value_field": "forbidden_substring"
+    }
+  }
+]

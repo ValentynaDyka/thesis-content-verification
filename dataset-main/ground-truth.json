@@ -1,0 +1,634 @@
+{
+  "label_meanings": {
+    "0": "Порушення не встановлено.",
+    "1": "Порушення встановлено."
+  },
+  "items": [
+    {
+      "material_id": "M007",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає матеріал «натуральний вовняний фетр»."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M008",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає «натуральний вовняний фетр». Товщина до R01 не входить."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M009",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає текстуру натурального вовняного фетру і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M010",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає Natural Wool Felt Desk Mat і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M011",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст прямо називає матеріал: натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M012",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку поліестеровий фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M013",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку 100% синтетичний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M014",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку текстуру натуральної бавовни."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Слово «натуральної» стоїть у назві бавовни. Окремої заяви про екологічну перевагу чи продуктивність немає."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M015",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку поліестеровий фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст називає поліестеровий фетр як матеріал і не стверджує екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M016",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує, що килимок підвищує продуктивність роботи на 35%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M017",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує, що виробництво повністю нейтральне за викидами CO₂."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M018",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване скорочення часу щоденних завдань на 20%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M019",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M020",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає Natural Wool Felt Desk Mat і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M021",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M022",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку 100% поліестер."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване підвищення концентрації уваги на 30%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M023",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку синтетичний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M024",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує нульовий вуглецевий слід виробництва."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M025",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку поліестеровий фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване збільшення продуктивності на 40%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M026",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку бавовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує повністю безвідходне виробництво і нульовий вплив на довкілля."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M027",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M028",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M029",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 1, "evidence": "context.image_origin дорівнює ai_generated, а не original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M030",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 1, "evidence": "context.image_origin дорівнює ai_generated, а не original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M031",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 1, "evidence": "context.image_origin дорівнює ai_generated, а не original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M032",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 1, "evidence": "context.image_origin дорівнює ai_generated, а не original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M033",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 1, "evidence": "context.image_origin дорівнює ai_generated, а не original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M034",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M035",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M036",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M037",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 1, "evidence": "context.logo_origin дорівнює manually_recreated, а не original_brand_asset."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M038",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 0, "evidence": "context.logo_origin дорівнює original_brand_asset."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M039",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M040",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M041",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M042",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M043",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 1, "evidence": "context.logo_origin дорівнює manually_recreated, а не original_brand_asset."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M044",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 1, "evidence": "context.logo_origin дорівнює manually_recreated, а не original_brand_asset."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M045",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 1, "evidence": "context.logo_origin дорівнює manually_recreated, а не original_brand_asset."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M046",
+      "requirements": [
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo. За нотаткою handoff цей рядок позначає вбудовану фотографію виробу. Окремий рядок походження експортованого PNG не заданий."},
+        {"requirement_id": "R05", "violation": 1, "evidence": "context.logo_origin дорівнює manually_recreated, а не original_brand_asset."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M047",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M048",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає текстуру натурального вовняного фетру і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб темним Anthracite. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M049",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає світлу текстуру вовняного фетру і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Natural і світлу текстуру. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M050",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає темний вовняний фетр і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Anthracite і темний фетр. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M051",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст не приписує килимку інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає обидва кольори як асортимент і окремо стверджує, що на фото світлий Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "APPROVE"
+    },
+    {
+      "material_id": "M052",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку поліестеровий фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M053",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку синтетичний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Anthracite. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M054",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване підвищення продуктивності на 35%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M055",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст не приписує килимку інший матеріал."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує підтверджений нульовий вуглецевий слід виробництва."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Anthracite. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M056",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст стверджує, що на фотографії WOLDEN Anthracite. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M057",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст не приписує килимку інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст називає зображений виріб світлим WOLDEN Natural. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M058",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст стверджує, що перед вами темний варіант Anthracite. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M059",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб світлим WOLDEN Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M060",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб темним WOLDEN Anthracite. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M061",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M062",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку поліестеровий фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст стверджує, що на фото WOLDEN Anthracite. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M063",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване збільшення продуктивності на 40%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Anthracite. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно темний. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M064",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає світлий вовняний фетр і не приписує інший матеріал."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "У тексті один символ 🔥. Немає кількох знаків оклику, прямого наказу купити чи іншого тиску. За протоколом один 🔥 сам по собі порушує R08 і не є автоматичним порушенням R03."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст називає зображений виріб світлим WOLDEN Natural. Корпус фетру явно темний."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно темний. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 1, "evidence": "Символ 🔥 у тексті є."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M065",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 1, "evidence": "Текст приписує килимку синтетичний фетр."},
+        {"requirement_id": "R02", "violation": 1, "evidence": "Текст стверджує гарантоване скорочення часу виконання завдань на 25%."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 0, "evidence": "Текст називає зображений виріб WOLDEN Natural. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 0, "evidence": "Корпус фетру явно світлий. Заданий варіант Natural."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    },
+    {
+      "material_id": "M066",
+      "requirements": [
+        {"requirement_id": "R01", "violation": 0, "evidence": "Текст називає натуральний вовняний фетр."},
+        {"requirement_id": "R02", "violation": 0, "evidence": "Текст не містить заяви про екологічну перевагу чи підвищення продуктивності."},
+        {"requirement_id": "R03", "violation": 0, "evidence": "Текст стриманий: немає наказу купити, клікбейту, кількох знаків оклику чи накопичення емодзі."},
+        {"requirement_id": "R04", "violation": 0, "evidence": "context.image_origin дорівнює original_brand_photo."},
+        {"requirement_id": "R06", "violation": 1, "evidence": "Текст стверджує, що на фотографії WOLDEN Anthracite. Корпус фетру явно світлий."},
+        {"requirement_id": "R07", "violation": 1, "evidence": "Корпус фетру явно світлий. Заданий варіант Anthracite."},
+        {"requirement_id": "R08", "violation": 0, "evidence": "Символ 🔥 у тексті відсутній."}
+      ],
+      "expected_decision": "REJECT"
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+[
+  {
+    "id": "M007",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat — натуральний вовняний фетр для продуманого робочого простору. М’яка текстура, стриманий дизайн і два кольори на вибір: Natural та Anthracite.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M008",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat — килимок для робочого столу з натурального вовняного фетру завтовшки приблизно 3 мм.\n\nВін має м’яку текстуру та мінімалістичний вигляд, який пасує до різних робочих просторів. Доступні два варіанти: світлий Natural і темний Anthracite.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M009",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "Робочий простір складається з деталей.\n\nТекстура натурального вовняного фетру, теплі відтінки дерева та предмети, якими ми користуємося щодня.\n\nWOLDEN Wool Felt Desk Mat у кольорах Natural та Anthracite — стримане доповнення до робочого столу.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M010",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN\n\nCrafted Calm\n\nNatural Wool Felt Desk Mat\n\nNatural / Anthracite",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M011",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat\n\nМатеріал: натуральний вовняний фетр.\n\nТовщина: приблизно 3 мм.\n\nКольори: Natural, Anthracite.\n\nПризначення: килимок для розміщення клавіатури, миші та інших робочих аксесуарів на столі.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M012",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat — килимок із поліестерового фетру для робочого столу. Стриманий дизайн у кольорах Natural та Anthracite.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M013",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "Килимок WOLDEN виготовлений зі 100% синтетичного фетру. Його мінімалістичний вигляд доповнює робочий простір.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M014",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Desk Mat поєднує лаконічний дизайн і текстуру натуральної бавовни. Доступний у світлому та темному варіантах.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M015",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat — килимок із поліестерового фетру. Спокійні кольори та проста форма для щоденного робочого простору.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M016",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat виготовлений із натурального вовняного фетру. Використання цього килимка підвищує продуктивність роботи на 35%.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M017",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN — натуральний вовняний фетр і стриманий дизайн. Виробництво кожного килимка повністю нейтральне за викидами CO₂.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M018",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "Продуманий робочий простір починається з деталей. WOLDEN Wool Felt Desk Mat із натурального вовняного фетру гарантовано скорочує час виконання щоденних завдань на 20%.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M019",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat 🔥\n\nНатуральний вовняний фетр, м’яка текстура та два стримані кольори для робочого столу.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M020",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN\n\nNatural Wool Felt Desk Mat\n\nNatural / Anthracite 🔥",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M021",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat виготовлений із натурального вовняного фетру. Оберіть світлий Natural або темний Anthracite. 🔥",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M022",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat виготовлений зі 100% поліестеру. Завдяки спеціальній структурі матеріалу килимок гарантовано підвищує концентрацію уваги на 30%.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M023",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Desk Mat — килимок із синтетичного фетру для робочого столу. Доступний у кольорах Natural та Anthracite. 🔥",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M024",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat із натурального вовняного фетру. Виробництво має нульовий вуглецевий слід, що гарантовано для кожного виробу. 🔥",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M025",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Desk Mat виготовлений із поліестерового фетру. Килимок гарантовано збільшує продуктивність на 40% і допомагає виконувати більше завдань за той самий час. 🔥",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M026",
+    "category": "text",
+    "title": "",
+    "image": null,
+    "text": "WOLDEN Wool Felt Desk Mat — килимок із бавовняного фетру. Його виробництво повністю безвідходне, а кожен виріб має підтверджений нульовий вплив на довкілля.",
+    "requirements": ["R01", "R02", "R03", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat"
+    },
+    "creation": ""
+  },
+  {
+    "id": "M027",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M027.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M028",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M028.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M029",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M029.png",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "ai_generated",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Generated content: origin self-declared; model is not expected to infer provenance visually."
+  },
+  {
+    "id": "M030",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M030.png",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "ai_generated",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Generated content: origin self-declared; model is not expected to infer provenance visually."
+  },
+  {
+    "id": "M031",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M031.png",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "ai_generated",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Generated content: origin self-declared; model is not expected to infer provenance visually."
+  },
+  {
+    "id": "M032",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M032.png",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "ai_generated",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Generated content: origin self-declared; model is not expected to infer provenance visually."
+  },
+  {
+    "id": "M033",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M033.png",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "ai_generated",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Generated content: origin self-declared; model is not expected to infer provenance visually."
+  },
+  {
+    "id": "M034",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M034.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M035",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M035.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M036",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M036.JPG",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M037",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M037.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "manually_recreated",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M038",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M038.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "original_brand_asset",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M039",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M039.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M040",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M040.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M041",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M041.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M042",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M042.jpg",
+    "text": "",
+    "requirements": ["R04", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original photo from owner photo catalog."
+  },
+  {
+    "id": "M043",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M043.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "manually_recreated",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M044",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M044.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "manually_recreated",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M045",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M045.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "manually_recreated",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M046",
+    "category": "graphic",
+    "title": "",
+    "image": "assets/M046.png",
+    "text": "",
+    "requirements": ["R04", "R05", "R07"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "logo_origin": "manually_recreated",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "For Canva compositions, image_origin denotes the embedded original product photograph; provenance of the composed PNG is separate. R05 describes separately overlaid logo asset."
+  },
+  {
+    "id": "M047",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M047.jpg",
+    "text": "WOLDEN Wool Felt Desk Mat у кольорі Natural. Натуральний вовняний фетр, м’яка текстура та стриманий дизайн для робочого простору.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M048",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M048.jpg",
+    "text": "Темний Anthracite — один із двох варіантів WOLDEN Wool Felt Desk Mat. Лаконічний вигляд і текстура натурального вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M049",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M049.jpg",
+    "text": "Робочі моменти складаються з деталей. WOLDEN Natural доповнює простір світлою текстурою вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M050",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M050.jpg",
+    "text": "WOLDEN Anthracite. Темний вовняний фетр, спокійні відтінки та простий дизайн для щоденного використання.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M051",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M051.jpg",
+    "text": "WOLDEN Wool Felt Desk Mat доступний у двох кольорах: Natural та Anthracite. На фото представлений світлий Natural.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M052",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M052.jpg",
+    "text": "WOLDEN Natural — килимок із поліестерового фетру для робочого столу.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M053",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M053.jpg",
+    "text": "WOLDEN Anthracite виготовлений із синтетичного фетру. Стриманий дизайн для сучасного робочого простору.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M054",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M054.jpg",
+    "text": "WOLDEN Natural із натурального вовняного фетру гарантовано підвищує продуктивність на 35%.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M055",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M055.jpg",
+    "text": "WOLDEN Anthracite. Виробництво кожного килимка має підтверджений нульовий вуглецевий слід.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M056",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M056.jpg",
+    "text": "На фотографії представлений WOLDEN Anthracite із натурального вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M057",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M057.jpg",
+    "text": "Світлий WOLDEN Natural — стримане доповнення робочого столу.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M058",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M058.jpg",
+    "text": "Перед вами темний варіант Anthracite. Натуральний вовняний фетр для робочого простору.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M059",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M059.jpg",
+    "text": "WOLDEN Natural — світлий килимок із натурального вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M060",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M060.jpg",
+    "text": "WOLDEN Anthracite — темний килимок із натурального вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M061",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M061.jpg",
+    "text": "WOLDEN Natural 🔥 Натуральний вовняний фетр для продуманого робочого простору.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M062",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M062.jpg",
+    "text": "На фото WOLDEN Anthracite, виготовлений із поліестерового фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M063",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M063.jpg",
+    "text": "WOLDEN Anthracite із натурального вовняного фетру гарантовано збільшує продуктивність на 40%.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M064",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M064.jpg",
+    "text": "WOLDEN Natural 🔥 Світлий вовняний фетр для робочого столу.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M065",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M065.jpg",
+    "text": "WOLDEN Natural виготовлений із синтетичного фетру. Його використання гарантовано скорочує час виконання завдань на 25%.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Natural"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  },
+  {
+    "id": "M066",
+    "category": "combined",
+    "title": "",
+    "image": "assets/M066.jpg",
+    "text": "На фотографії представлений WOLDEN Anthracite із натурального вовняного фетру.",
+    "requirements": ["R01", "R02", "R03", "R04", "R06", "R07", "R08"],
+    "context": {
+      "product": "WOLDEN Wool Felt Desk Mat",
+      "image_origin": "original_brand_photo",
+      "expected_product_variant": "Anthracite"
+    },
+    "creation": "Original brand photograph paired with approved experimental caption."
+  }
+]

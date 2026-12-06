@@ -1,0 +1,452 @@
+{
+  "metrics_version": "1.0.0",
+  "interpretation_limit": "Числа описують лише цей запуск. Програма не робить висновок про перевагу жодного методу.",
+  "positive_class": "Наявність порушення в еталоні (violation=1).",
+  "binary_rule": "Передбачення позитивного класу — лише result=1. result=0 і result=null не є виявленням порушення. result=null додатково входить до undefined_rate.",
+  "time_definition": "mean_material_check_ms є середнім procedure_ms. Це сума тривалостей дій методу для одного матеріалу: пакетний запит методу A рахується один раз. Повторно використана дія зберігає тривалість первинного виклику. Якщо частина дій матеріалу не виконувалась, procedure_ms цього матеріалу є null і він не входить у середнє. mean_wall_clock_ms є середнім часом цього процесу.",
+  "methods": [
+    {
+      "method": "A",
+      "evaluated_materials": [
+        "M007",
+        "M008",
+        "M009",
+        "M010",
+        "M011",
+        "M012",
+        "M013",
+        "M014",
+        "M015",
+        "M016",
+        "M017",
+        "M018",
+        "M019",
+        "M020",
+        "M021",
+        "M022",
+        "M023",
+        "M024",
+        "M025",
+        "M026",
+        "M027",
+        "M028",
+        "M029",
+        "M030",
+        "M031",
+        "M032",
+        "M033",
+        "M034",
+        "M035",
+        "M036",
+        "M037",
+        "M038",
+        "M039",
+        "M040",
+        "M041",
+        "M042",
+        "M043",
+        "M044",
+        "M045",
+        "M046",
+        "M047",
+        "M048",
+        "M049",
+        "M050",
+        "M051",
+        "M052",
+        "M053",
+        "M054",
+        "M055",
+        "M056",
+        "M057",
+        "M058",
+        "M059",
+        "M060",
+        "M061",
+        "M062",
+        "M063",
+        "M064",
+        "M065",
+        "M066"
+      ],
+      "pairs": 266,
+      "confusion": {
+        "tp": 48,
+        "fp": 13,
+        "fn": 13,
+        "tn": 192
+      },
+      "precision": {
+        "value": 0.7868852459016393,
+        "numerator": 48,
+        "denominator": 61,
+        "explanation": null
+      },
+      "recall": {
+        "value": 0.7868852459016393,
+        "numerator": 48,
+        "denominator": 61,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.7868852459016392,
+        "explanation": null
+      },
+      "far": {
+        "value": 0.13333333333333333,
+        "numerator": 6,
+        "denominator": 45,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0.06666666666666667,
+        "numerator": 4,
+        "denominator": 60,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0.03383458646616541,
+        "numerator": 9,
+        "denominator": 266,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 9,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 196,
+        "result_1": 61,
+        "result_null": 9
+      },
+      "mean_material_check_ms": {
+        "value": 5471.75,
+        "unit": "ms",
+        "materials_with_time": 60,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 5482.183333333333,
+        "unit": "ms",
+        "material_count": 60,
+        "explanation": null
+      },
+      "api_requests": 60,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 205700,
+      "output_tokens": 13346,
+      "total_tokens": 219046,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 0.8333333333333334,
+        "numerator": 50,
+        "denominator": 60,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    },
+    {
+      "method": "B",
+      "evaluated_materials": [
+        "M007",
+        "M008",
+        "M009",
+        "M010",
+        "M011",
+        "M012",
+        "M013",
+        "M014",
+        "M015",
+        "M016",
+        "M017",
+        "M018",
+        "M019",
+        "M020",
+        "M021",
+        "M022",
+        "M023",
+        "M024",
+        "M025",
+        "M026",
+        "M027",
+        "M028",
+        "M029",
+        "M030",
+        "M031",
+        "M032",
+        "M033",
+        "M034",
+        "M035",
+        "M036",
+        "M037",
+        "M038",
+        "M039",
+        "M040",
+        "M041",
+        "M042",
+        "M043",
+        "M044",
+        "M045",
+        "M046",
+        "M047",
+        "M048",
+        "M049",
+        "M050",
+        "M051",
+        "M052",
+        "M053",
+        "M054",
+        "M055",
+        "M056",
+        "M057",
+        "M058",
+        "M059",
+        "M060",
+        "M061",
+        "M062",
+        "M063",
+        "M064",
+        "M065",
+        "M066"
+      ],
+      "pairs": 266,
+      "confusion": {
+        "tp": 55,
+        "fp": 39,
+        "fn": 6,
+        "tn": 166
+      },
+      "precision": {
+        "value": 0.5851063829787234,
+        "numerator": 55,
+        "denominator": 94,
+        "explanation": null
+      },
+      "recall": {
+        "value": 0.9016393442622951,
+        "numerator": 55,
+        "denominator": 61,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.7096774193548386,
+        "explanation": null
+      },
+      "far": {
+        "value": 0.044444444444444446,
+        "numerator": 2,
+        "denominator": 45,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0.06666666666666667,
+        "numerator": 4,
+        "denominator": 60,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0.015037593984962405,
+        "numerator": 4,
+        "denominator": 266,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 4,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 168,
+        "result_1": 94,
+        "result_null": 4
+      },
+      "mean_material_check_ms": {
+        "value": 19995.166666666668,
+        "unit": "ms",
+        "materials_with_time": 60,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 20030.666666666668,
+        "unit": "ms",
+        "material_count": 60,
+        "explanation": null
+      },
+      "api_requests": 266,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 852218,
+      "output_tokens": 19704,
+      "total_tokens": 871922,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 0.8666666666666667,
+        "numerator": 52,
+        "denominator": 60,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    },
+    {
+      "method": "C",
+      "evaluated_materials": [
+        "M007",
+        "M008",
+        "M009",
+        "M010",
+        "M011",
+        "M012",
+        "M013",
+        "M014",
+        "M015",
+        "M016",
+        "M017",
+        "M018",
+        "M019",
+        "M020",
+        "M021",
+        "M022",
+        "M023",
+        "M024",
+        "M025",
+        "M026",
+        "M027",
+        "M028",
+        "M029",
+        "M030",
+        "M031",
+        "M032",
+        "M033",
+        "M034",
+        "M035",
+        "M036",
+        "M037",
+        "M038",
+        "M039",
+        "M040",
+        "M041",
+        "M042",
+        "M043",
+        "M044",
+        "M045",
+        "M046",
+        "M047",
+        "M048",
+        "M049",
+        "M050",
+        "M051",
+        "M052",
+        "M053",
+        "M054",
+        "M055",
+        "M056",
+        "M057",
+        "M058",
+        "M059",
+        "M060",
+        "M061",
+        "M062",
+        "M063",
+        "M064",
+        "M065",
+        "M066"
+      ],
+      "pairs": 266,
+      "confusion": {
+        "tp": 55,
+        "fp": 45,
+        "fn": 6,
+        "tn": 160
+      },
+      "precision": {
+        "value": 0.55,
+        "numerator": 55,
+        "denominator": 100,
+        "explanation": null
+      },
+      "recall": {
+        "value": 0.9016393442622951,
+        "numerator": 55,
+        "denominator": 61,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.6832298136645962,
+        "explanation": null
+      },
+      "far": {
+        "value": 0.044444444444444446,
+        "numerator": 2,
+        "denominator": 45,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 60,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0.0037593984962406013,
+        "numerator": 1,
+        "denominator": 266,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 1,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 165,
+        "result_1": 100,
+        "result_null": 1
+      },
+      "mean_material_check_ms": {
+        "value": 8512.488668783324,
+        "unit": "ms",
+        "materials_with_time": 60,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 8528.216666666667,
+        "unit": "ms",
+        "material_count": 60,
+        "explanation": null
+      },
+      "api_requests": 180,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 382580,
+      "output_tokens": 14821,
+      "total_tokens": 397401,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 0.8333333333333334,
+        "numerator": 50,
+        "denominator": 60,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    }
+  ],
+  "ground_truth_sha256": "d902995baed632f96f9cc738974b3c8b2410bbf0d27aea6dd594381205f2bbfb",
+  "evaluated_at": "2026-12-02T16:29:12.148Z"
+}

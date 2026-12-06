@@ -1,0 +1,302 @@
+{
+  "metrics_version": "1.0.0",
+  "interpretation_limit": "Числа описують лише цей запуск. Програма не робить висновок про перевагу жодного методу.",
+  "positive_class": "Наявність порушення в еталоні (violation=1).",
+  "binary_rule": "Передбачення позитивного класу — лише result=1. result=0 і result=null не є виявленням порушення. result=null додатково входить до undefined_rate.",
+  "time_definition": "mean_material_check_ms є середнім procedure_ms. Це сума тривалостей дій методу для одного матеріалу: пакетний запит методу A рахується один раз. Повторно використана дія зберігає тривалість первинного виклику. Якщо частина дій матеріалу не виконувалась, procedure_ms цього матеріалу є null і він не входить у середнє. mean_wall_clock_ms є середнім часом цього процесу.",
+  "methods": [
+    {
+      "method": "A",
+      "evaluated_materials": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010"
+      ],
+      "pairs": 34,
+      "confusion": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 2,
+        "tn": 26
+      },
+      "precision": {
+        "value": 0.6666666666666666,
+        "numerator": 4,
+        "denominator": 6,
+        "explanation": null
+      },
+      "recall": {
+        "value": 0.6666666666666666,
+        "numerator": 4,
+        "denominator": 6,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.6666666666666666,
+        "explanation": null
+      },
+      "far": {
+        "value": 0.4,
+        "numerator": 2,
+        "denominator": 5,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 10,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 34,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 0,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 28,
+        "result_1": 6,
+        "result_null": 0
+      },
+      "mean_material_check_ms": {
+        "value": 2920.2,
+        "unit": "ms",
+        "materials_with_time": 10,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 2925.7,
+        "unit": "ms",
+        "material_count": 10,
+        "explanation": null
+      },
+      "api_requests": 10,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 21989,
+      "output_tokens": 2098,
+      "total_tokens": 24087,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 0.7,
+        "numerator": 7,
+        "denominator": 10,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    },
+    {
+      "method": "B",
+      "evaluated_materials": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010"
+      ],
+      "pairs": 34,
+      "confusion": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "tn": 27
+      },
+      "precision": {
+        "value": 0.8571428571428571,
+        "numerator": 6,
+        "denominator": 7,
+        "explanation": null
+      },
+      "recall": {
+        "value": 1,
+        "numerator": 6,
+        "denominator": 6,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.923076923076923,
+        "explanation": null
+      },
+      "far": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 5,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 10,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0.029411764705882353,
+        "numerator": 1,
+        "denominator": 34,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 1,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 26,
+        "result_1": 7,
+        "result_null": 1
+      },
+      "mean_material_check_ms": {
+        "value": 9288.6,
+        "unit": "ms",
+        "materials_with_time": 10,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 9301.4,
+        "unit": "ms",
+        "material_count": 10,
+        "explanation": null
+      },
+      "api_requests": 34,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 69816,
+      "output_tokens": 2750,
+      "total_tokens": 72566,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 1,
+        "numerator": 10,
+        "denominator": 10,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    },
+    {
+      "method": "C",
+      "evaluated_materials": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010"
+      ],
+      "pairs": 34,
+      "confusion": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "tn": 27
+      },
+      "precision": {
+        "value": 0.8333333333333334,
+        "numerator": 5,
+        "denominator": 6,
+        "explanation": null
+      },
+      "recall": {
+        "value": 0.8333333333333334,
+        "numerator": 5,
+        "denominator": 6,
+        "explanation": null
+      },
+      "f1": {
+        "value": 0.8333333333333334,
+        "explanation": null
+      },
+      "far": {
+        "value": 0.2,
+        "numerator": 1,
+        "denominator": 5,
+        "explanation": null
+      },
+      "review_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 10,
+        "explanation": null
+      },
+      "undefined_rate": {
+        "value": 0,
+        "numerator": 0,
+        "denominator": 34,
+        "explanation": null
+      },
+      "undefined_breakdown": {
+        "llm": 0,
+        "code": 0,
+        "invalid_response": 0,
+        "api_error": 0,
+        "not_run": 0
+      },
+      "result_counts": {
+        "result_0": 28,
+        "result_1": 6,
+        "result_null": 0
+      },
+      "mean_material_check_ms": {
+        "value": 3902.891412599999,
+        "unit": "ms",
+        "materials_with_time": 10,
+        "materials_without_time": 0,
+        "explanation": null
+      },
+      "mean_wall_clock_ms": {
+        "value": 3909.8,
+        "unit": "ms",
+        "material_count": 10,
+        "explanation": null
+      },
+      "api_requests": 24,
+      "reused_requests": 0,
+      "requests_missing_usage": 0,
+      "input_tokens": 35415,
+      "output_tokens": 2147,
+      "total_tokens": 37562,
+      "token_explanation": null,
+      "decision_agreement": {
+        "value": 0.9,
+        "numerator": 9,
+        "denominator": 10,
+        "explanation": null
+      },
+      "missing_output_pairs": [],
+      "unmatched_output_pairs": [],
+      "duplicate_output_pairs": []
+    }
+  ],
+  "ground_truth_sha256": "ce89a588791415dc8a1d56e8d6631b560a05bbf4515da99a43306aef4d854855",
+  "evaluated_at": "2026-12-02T18:27:04.049Z"
+}
